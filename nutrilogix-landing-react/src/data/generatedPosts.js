@@ -5150,5 +5150,194 @@ export const generatedPosts = [
         "type": "cta"
       }
     ]
+  },
+          {
+    "slug": "b-vitamins-energy-metabolism",
+    "title": "B Vitamins for Energy Metabolism: What They Do in the Foods You Already Eat",
+    "excerpt": "B vitamins for energy metabolism help enzymes turn food into ATP—not a caffeine lift. What each B vitamin does, which foods supply it, and who is at risk.",
+    "author": "Anthony Smith",
+    "authorInitial": "A",
+    "date": "Dec 10, 2026",
+    "dateISO": "2026-12-10",
+    "readTime": "8 min",
+    "category": "Nutrition Science",
+    "keywords": "b vitamins for energy metabolism, thiamin B1, riboflavin B2, niacin B3, pantothenic acid B5, vitamin B6, biotin B7, folate B9, vitamin B12 energy, B vitamin food sources",
+    "image": "/assets/images/b-vitamin-foods-eggs-avocado.jpg",
+    "imageAlt": "Hard-boiled eggs, spinach, avocado, and toast on a dark plate. Photo via Unsplash, Unsplash License.",
+    "sources": [
+      "NIH Office of Dietary Supplements. Thiamin: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Riboflavin: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Niacin: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Pantothenic Acid: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Vitamin B6: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Biotin: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Folate: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Vitamin B12: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "NIH Office of Dietary Supplements. Vitamin B12: Fact Sheet for Consumers. https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/",
+      "NIH Office of Dietary Supplements. Frequently Asked Questions. https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions/",
+      "CDC. About Folic Acid. https://www.cdc.gov/folic-acid/about/index.html",
+      "Kennedy DO. B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review. Nutrients. 2016;8(2):68. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4772032/ https://pubmed.ncbi.nlm.nih.gov/26828517/",
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "Hero photograph via Unsplash (photo-1482049016688-2d3e1b311543), Unsplash License. https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&q=80"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "B vitamins for energy metabolism are not a hidden calorie source, and they are not caffeine. They are water-soluble helpers. In cells they become coenzymes — partners that let enzymes turn carbohydrate, fat, and protein into ATP. If a helper is missing, that work stalls. If it is already there, taking more does not add fuel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calories are energy you eat. Caffeine is a stimulant. B vitamins are tools. This post stays with what the <a href=\"https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/\">NIH Office of Dietary Supplements</a> fact sheets and a peer-reviewed coenzyme review support: what each B vitamin does, which foods supply it, who is actually at higher risk, and why a B-complex is not a stand-in for breakfast. For the energy cost of digesting meals, see <a href=\"/blog/thermic-effect-of-food-metabolism\">the thermic effect of food</a>. For the fuels those coenzymes act on, see <a href=\"/blog/understanding-macros\">Understanding Macros</a>."
+      },
+      {
+        "type": "heading",
+        "text": "The short answer"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Well supported:</strong> the eight B vitamins act as coenzymes. Thiamin, riboflavin, niacin, and pantothenic acid sit especially close to mitochondrial energy production.",
+          "<strong>Well supported:</strong> mixed U.S. diets usually meet recommended intakes for several B vitamins. Extra risk belongs to specific groups — not “everyone who feels tired.”",
+          "<strong>Well supported:</strong> folic acid before and in early pregnancy helps prevent neural tube defects. Vitamin B12 is not naturally present in plant foods.",
+          "<strong>Not a boost:</strong> vitamin B12 supplements do not increase energy or endurance in people who already get enough. B vitamins are not calories."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Coenzymes, not calories"
+      },
+      {
+        "type": "paragraph",
+        "text": "A 2016 review in <em>Nutrients</em> by <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4772032/\">Kennedy</a> states that the eight water-soluble B vitamins act as coenzymes in a vast array of catabolic and anabolic enzymatic reactions. The active forms of thiamin, riboflavin, niacin, and pantothenic acid are essential coenzymes in mitochondrial aerobic respiration and ATP formation, through the citric acid cycle and the electron transport chain. Acetyl-CoA, which includes pantothenic acid, is a main substrate for that cycle."
+      },
+      {
+        "type": "callout",
+        "text": "If any one of those coenzymes is missing, the cycle has a bottleneck. That is not the same as “more B vitamins equal more ATP” when the diet already covers the vitamin. The NIH consumer fact sheet on <a href=\"https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/\">vitamin B12</a>: manufacturers often promote B12 for energy, athletic performance, and endurance, but B12 does not provide those benefits in people who get enough from their diet."
+      },
+      {
+        "type": "heading",
+        "text": "What each B vitamin does — and which foods carry it"
+      },
+      {
+        "type": "paragraph",
+        "text": "Amounts below are from the NIH ODS health-professional fact sheets, which draw food values from <a href=\"https://fdc.nal.usda.gov/\">USDA FoodData Central</a>. Daily Values (DVs) are the FDA label numbers on those sheets, not a personal prescription. Foods that provide 20% or more of a DV are labeled “high” sources; smaller percentages still add up across a day."
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Thiamin (B1).</strong> <a href=\"https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/\">ODS</a>: critical for energy metabolism; most body thiamin is TDP, a cofactor for glucose, amino acid, and lipid enzymes. Adult RDA ages 19–50: 1.2 mg (men), 1.1 mg (women). Unenriched cooked oatmeal, ½ cup: 0.1 mg (8% DV). Boiled black beans, ½ cup: 0.4 mg (33% DV).",
+          "<strong>Riboflavin (B2).</strong> <a href=\"https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/\">ODS</a>: FMN and FAD coenzymes used in energy production and fat metabolism. Adult RDA ages 19–50: 1.3 mg (men), 1.1 mg (women). One large scrambled egg: 0.2 mg (15% DV). One cup 2% milk: 0.5 mg (38% DV).",
+          "<strong>Niacin (B3).</strong> <a href=\"https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/\">ODS</a>: converted to NAD; more than 400 enzymes need it. NAD transfers energy from carbohydrate, fat, and protein to ATP. Adult RDA: 16 mg NE (men), 14 mg NE (women). Grilled chicken breast, 3 ounces: 10.3 mg (64% DV).",
+          "<strong>Pantothenic acid (B5).</strong> <a href=\"https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/\">ODS</a>: used to make coenzyme A for fatty acid synthesis and breakdown. Adult AI: 5 mg/day. Almost all foods contain some. Cooked oats, ½ cup: 0.4 mg (8% DV). Deficiency is rare except in severe malnutrition.",
+          "<strong>Vitamin B6.</strong> <a href=\"https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/\">ODS</a>: PLP and PMP take part in more than 100 enzyme reactions, mostly protein metabolism, plus carbohydrate and lipid work, gluconeogenesis, and glycogenolysis. Adult RDA ages 19–50: 1.3 mg. Canned chickpeas, 1 cup: 1.1 mg (65% DV).",
+          "<strong>Biotin (B7).</strong> <a href=\"https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/\">ODS</a>: cofactor for five carboxylases in fatty acid, glucose, and amino acid metabolism. Adult AI: 30 mcg. A cooked whole egg: 10.0 mcg (33% DV). Raw egg-white avidin binds biotin; cooking denatures it.",
+          "<strong>Folate (B9).</strong> <a href=\"https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/\">ODS</a>: coenzyme for DNA/RNA synthesis and amino acid metabolism — not a calorie source. Adult RDA: 400 mcg DFE; pregnancy: 600 mcg DFE. Boiled spinach, ½ cup: 131 mcg DFE (33% DV).",
+          "<strong>Vitamin B12.</strong> <a href=\"https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/\">ODS</a>: cofactor for methionine synthase and L-methylmalonyl-CoA mutase, plus red blood cells, DNA, and myelin. Adult RDA: 2.4 mcg. Not naturally in plants. Cooked Atlantic salmon, 3 ounces: 2.6 mcg (108% DV)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Tuesday oatmeal bowl is a thiamin example, not a lab panel"
+      },
+      {
+        "type": "paragraph",
+        "text": "ODS lists oatmeal (regular and quick, unenriched, cooked with water, ½ cup) at 0.1 mg thiamin, 8% of the DV — a modest contribution. Whole grains, beans, pork, and fortified cereal do more of the day’s work. Oats still belong in the picture if you eat them often; that is separate from the <a href=\"/blog/beta-glucan-oats-cholesterol-blood-sugar-science\">oat beta-glucan</a> story on cholesterol and blood sugar."
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/nutrilogix-meal-scan-oatmeal.webp",
+        "alt": "Nutrilogix Scan Food screen framing a bowl of oatmeal with strawberries and pecans on a marble counter. Buttons for Scan Food, Barcode, and Food Label sit above the shutter."
+      },
+      {
+        "type": "paragraph",
+        "text": "The screen above is a real Nutrilogix photo meal scan of oatmeal with strawberries and pecans. The app is identifying the plate so you can log it. It is not a per-vitamin B breakdown. Use it to record the meal you actually ate. Use the NIH tables above if you want to know which B vitamins that pattern of foods tends to carry."
+      },
+      {
+        "type": "heading",
+        "text": "Who is actually at risk of low B vitamins"
+      },
+      {
+        "type": "paragraph",
+        "text": "“Everyone who is tired” is not a risk group. The ODS sheets name narrower ones. Most people in the United States consume recommended amounts of thiamin, riboflavin, and vitamin B12 from food. Inadequacy still happens — usually because of diet pattern, absorption, life stage, or medication, not because a random adult skipped a B-complex."
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Vitamin B12 — vegans and many vegetarians.</strong> ODS: B12 is in animal foods, not naturally in plants. Vegans and vegetarians who skip meat have higher deficiency risk. Fortified foods and supplements can reduce it.",
+          "<strong>Vitamin B12 — older adults.</strong> ODS: 3% to 43% of community-dwelling older adults meet serum-based deficiency definitions, especially with atrophic gastritis. People over 50 should get most B12 from fortified foods or supplements because food-bound B12 is harder to absorb.",
+          "<strong>Vitamin B12 — metformin and acid-suppressing drugs.</strong> ODS: metformin might reduce B12 absorption. Proton pump inhibitors and H2 blockers can interfere with absorbing B12 from food. Ask a clinician rather than self-prescribing a megadose.",
+          "<strong>Folate — pregnancy and anyone who could become pregnant.</strong> ODS: 400 mcg/day folic acid from supplements and/or fortified foods, plus food folate. Pregnancy RDA: 600 mcg DFE. <a href=\"https://www.cdc.gov/folic-acid/about/index.html\">CDC</a>: folic acid is the only folate type shown in studies to help prevent neural tube defects, which form in the first weeks of pregnancy.",
+          "<strong>Thiamin — alcohol dependence.</strong> ODS: deficiency can follow low intake plus lower absorption or higher excretion, including with alcohol dependence. Named diseases include beriberi and Wernicke-Korsakoff syndrome.",
+          "<strong>Pantothenic acid and biotin:</strong> ODS says pantothenic acid deficiency is rare except in severe malnutrition. Cooking denatures avidin in egg whites so it no longer blocks biotin."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Supplements do not mint energy if you are not deficient"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two NIH pages close the loop. The B12 consumer fact sheet: if you have a deficiency, treatment should make you feel better; taking B12 will not give you extra energy if you already get enough. The health-professional sheet’s “Energy and endurance” section: B12 is often promoted as an energy enhancer and performance booster, but supplementation appears to have no beneficial effect on performance in the absence of a nutritional deficit. The <a href=\"https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions/\">ODS FAQ</a> says the same, and notes that vitamin B6, folate, and niacin have upper limits."
+      },
+      {
+        "type": "callout",
+        "text": "Fatigue has many causes. Documented B12 deficiency can include megaloblastic anemia that makes people tired and weak. That does not license the reverse claim — that tiredness means you need a B-complex, or that a B-complex is a stimulant. If you are in a risk group above, ask a clinician about testing. Do not diagnose yourself from a supplement aisle."
+      },
+      {
+        "type": "heading",
+        "text": "What the scan actually shows"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nutrilogix photo meal scanning logs the plate and estimates calories and macros. Health Scores rate food quality from 0 to 100 using processing and ingredient quality — the same idea as <a href=\"/blog/health-scores-beyond-calories\">Health Scores: Why Calories Alone Are Lying to You</a>. The screenshots in this post do not show a per-vitamin B panel, and this article does not claim the app provides one."
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/nutrilogix-health-score-oatmeal.webp",
+        "alt": "Nutrilogix Selected Food card for oatmeal with fresh strawberries: Health Score 79 Good, 485 kcal, 24 g protein, 68 g carbohydrate, and 21 g fat, with a Log Food button."
+      },
+      {
+        "type": "paragraph",
+        "text": "The follow-up card: Health Score 79 (“Good”), 485 kcal, and grams of protein, carbohydrate, and fat. That is food quality plus macros, not a thiamin assay. For B-vitamin detail, look the foods up in ODS and FoodData Central — oats for a little thiamin, eggs or dairy for riboflavin and B12, greens and legumes for folate."
+      },
+      {
+        "type": "heading",
+        "text": "FAQ"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Do B vitamins give you energy?</strong> They help enzymes extract energy from the carbohydrate, fat, and protein you already ate. They are not calories or caffeine. NIH: B12 supplements do not raise energy or endurance when B12 status is already sufficient.",
+          "<strong>Does oatmeal cover the B-complex?</strong> No. Unenriched cooked oats contribute 0.1 mg thiamin per ½ cup in the ODS table, plus some pantothenic acid. They are not a B12 source.",
+          "<strong>Should vegans take B12?</strong> Plant foods do not naturally contain it. ODS: vegans have higher deficiency risk; fortified foods and supplements can substantially reduce that risk.",
+          "<strong>Does a high Health Score mean high B vitamins?</strong> No. The 79 on the oatmeal card is Nutrilogix’s quality rating, not a micronutrient total."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to actually do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Eat the foods that already carry B vitamins</strong> — eggs, dairy, meat or fish, legumes, leafy greens, whole grains, and fortified cereal if you use it.",
+          "<strong>Treat B12 as the exception on a vegan plate</strong> — fortified foods or a supplement, not hope from plants.",
+          "<strong>If you could become pregnant, follow the folic acid recommendation</strong> — 400 mcg folic acid daily from supplements and/or fortified foods, plus food folate (ODS and CDC). That is birth-defect prevention, not an energy hack.",
+          "<strong>If you are over 50, on metformin, or on a long-term acid-reducing drug</strong> — ask a clinician about B12 rather than guessing from fatigue.",
+          "<strong>Log the meal if it helps</strong> — photo scan, then calories, macros, and a Health Score. Use NIH tables when you care about a specific B vitamin."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you remember one line: B vitamins for energy metabolism are the wrenches, not the gasoline and not the espresso. Keep them in the diet. Extra wrenches do not add horsepower when the set is already on the bench."
+      },
+      {
+        "type": "paragraph",
+        "text": "This article is for general information only and is not medical advice."
+      },
+      {
+        "type": "cta"
+      }
+    ]
   }
 ]
