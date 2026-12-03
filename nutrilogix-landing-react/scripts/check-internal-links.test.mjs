@@ -16,6 +16,19 @@ test('unpublishedBlogLinkTargets ignores published slugs and pagination', () => 
   assert.deepEqual(unpublishedBlogLinkTargets(html, published), ['future-dated-post'])
 })
 
+test('b-vitamins-energy-metabolism is unpublished until Dec 10, 2026', () => {
+  const before = new Date('2026-12-09T18:00:00.000Z')
+  const onDay = new Date('2026-12-10T17:00:00.000Z')
+  const beforeSlugs = new Set(listPublishedPosts(before).map((post) => post.slug))
+  const onDaySlugs = new Set(listPublishedPosts(onDay).map((post) => post.slug))
+  const html = '<a href="/blog/b-vitamins-energy-metabolism">B vitamins for energy metabolism</a>'
+
+  assert.deepEqual(unpublishedBlogLinkTargets(html, beforeSlugs), ['b-vitamins-energy-metabolism'])
+  assert.deepEqual(unpublishedBlogLinkTargets(html, onDaySlugs), [])
+  assert.equal(beforeSlugs.has('b-vitamins-energy-metabolism'), false)
+  assert.ok(onDaySlugs.has('b-vitamins-energy-metabolism'))
+})
+
 test('holiday-party-logging is allowed once its publish day arrives', () => {
   const before = new Date('2026-11-16T18:00:00.000Z')
   const onDay = new Date('2026-11-19T17:00:00.000Z')
