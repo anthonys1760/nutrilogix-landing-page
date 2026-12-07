@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { postRedirects } from '../src/data/postRedirects.js'
+import { postRedirects, retiredRedirectUrl } from '../src/data/postRedirects.js'
 import { SITE_ORIGIN, canonicalUrl, extractBlogPosting } from '../src/seoHead.js'
 import { getAllRoutes } from './routes.mjs'
 
@@ -180,24 +180,30 @@ for (const [fromSlug, toSlug] of Object.entries(postRedirects)) {
   const rel = `blog/${fromSlug}/index.html`
   const sibling = `blog/${fromSlug}.html`
   const targetPath = `/blog/${toSlug}`
-  const canonicalTarget = `${SITE_ORIGIN}${targetPath}`
+  const canonicalTarget = retiredRedirectUrl(toSlug)
   if (!exists(rel)) {
     fail(`missing redirect page ${rel}`)
   } else {
     const html = readDist(rel)
     if (!exists(sibling)) fail(`missing redirect page ${sibling}`)
     else if (readDist(sibling) !== html) fail(`${sibling} does not match ${rel}`)
-    if (!html.includes(`<meta http-equiv="refresh" content="0; url=${targetPath}"`)) {
-      fail(`${rel} missing meta refresh to ${targetPath}`)
+    if (/noindex/i.test(html)) fail(`${rel} must not include noindex`)
+    if (html.includes(scriptSrc) || html.includes('<div id="root">')) {
+      fail(`${rel} must stay a static redirect, not the SPA shell`)
     }
-    if (!html.includes(`<link rel="canonical" href="${canonicalTarget}"`)) {
+    if (!html.includes(`<meta http-equiv="refresh" content="0; url=${canonicalTarget}">`)) {
+      fail(`${rel} missing 0-second meta refresh to ${canonicalTarget}`)
+    }
+    if (!html.includes(`<link rel="canonical" href="${canonicalTarget}">`)) {
       fail(`${rel} missing canonical ${canonicalTarget}`)
     }
-    if (!html.includes('<meta name="robots" content="noindex"')) fail(`${rel} missing noindex`)
-    if (!html.includes(`location.replace(${JSON.stringify(targetPath)})`)) fail(`${rel} missing JS redirect`)
-    if (!html.includes(`<a href="${targetPath}">`)) fail(`${rel} missing visible link`)
+    if (!html.includes(`location.replace(${JSON.stringify(canonicalTarget)} + location.hash)`)) {
+      fail(`${rel} missing JS redirect that preserves the hash`)
+    }
+    if (!html.includes(`<a href="${canonicalTarget}">`)) fail(`${rel} missing visible link`)
     if (html.includes('BlogPosting')) fail(`${rel} should be a redirect, not an article`)
   }
+  if (!exists(`blog/${toSlug}/index.html`)) fail(`missing kept post blog/${toSlug}/index.html`)
   if (sitemap.includes(`<loc>${SITE_ORIGIN}/blog/${fromSlug}</loc>`)) {
     fail(`sitemap still lists /blog/${fromSlug}`)
   }
