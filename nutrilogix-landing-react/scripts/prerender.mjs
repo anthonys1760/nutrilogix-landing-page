@@ -3,8 +3,8 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { generatedPosts } from '../src/data/generatedPosts.js'
-import { postRedirects } from '../src/data/postRedirects.js'
-import { SITE_ORIGIN, enrichHeadFromBlogPosting, escapeHtml, extractBlogPosting, serializeHead } from '../src/seoHead.js'
+import { postRedirects, retiredRedirectHtml } from '../src/data/postRedirects.js'
+import { SITE_ORIGIN, enrichHeadFromBlogPosting, extractBlogPosting, serializeHead } from '../src/seoHead.js'
 import { getAllRoutes, getPostRoutes } from './routes.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -99,9 +99,15 @@ const { render } = await import(pathToFileURL(join(ssrDir, entryFile)).href)
 
 const template = readFileSync(join(distDir, 'index.html'), 'utf8')
 const routes = getAllRoutes()
+const redirectSourcePaths = new Set(
+  Object.keys(postRedirects).map((slug) => `/blog/${slug}`),
+)
 const rendered = []
 
 for (const route of routes) {
+  if (redirectSourcePaths.has(route.path)) {
+    throw new Error(`Retired slug ${route.path} must not be prerendered as an SPA page`)
+  }
   let result
   try {
     result = render(route.path)
@@ -174,25 +180,7 @@ for (const post of generatedPosts) keptTitles[post.slug] = post.title
 for (const [fromSlug, toSlug] of Object.entries(postRedirects)) {
   const title = keptTitles[toSlug]
   if (!title) throw new Error(`Missing title for redirect target ${toSlug}`)
-  const targetPath = `/blog/${toSlug}`
-  const canonical = `${SITE_ORIGIN}${targetPath}`
-  const html = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Redirecting to ${escapeHtml(title)}</title>
-  <meta name="robots" content="noindex" />
-  <meta http-equiv="refresh" content="0; url=${targetPath}" />
-  <link rel="canonical" href="${canonical}" />
-  <script>location.replace(${JSON.stringify(targetPath)});</script>
-</head>
-<body>
-  <p>This page has moved. <a href="${targetPath}">${escapeHtml(title)}</a></p>
-</body>
-</html>
-`
-  writeRoute(`/blog/${fromSlug}`, html)
+  writeRoute(`/blog/${fromSlug}`, retiredRedirectHtml(title, toSlug))
 }
 console.log(`Wrote ${Object.keys(postRedirects).length} retired-slug redirect pages`)
 

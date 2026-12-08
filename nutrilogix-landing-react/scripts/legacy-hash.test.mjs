@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { generatedPosts } from '../src/data/generatedPosts.js'
-import { postRedirects } from '../src/data/postRedirects.js'
+import { postRedirects, retiredRedirectHtml, retiredRedirectUrl } from '../src/data/postRedirects.js'
 import { legacyHashToPath } from '../src/legacyHash.js'
 import { canonicalUrl, extractBlogPosting, toCanonicalPath } from '../src/seoHead.js'
 
@@ -59,6 +59,27 @@ test('every published post hash redirects to its path', () => {
   )
   assert.equal(JSON.stringify(generatedPosts).includes('href=\\"#/blog/'), false)
   assert.equal(JSON.stringify(generatedPosts).includes('#/blog/'), false)
+})
+
+test('retired slug redirects are static 0-second refresh pages without noindex', () => {
+  const expected = {
+    'thermic-effect-of-food': 'thermic-effect-of-food-metabolism',
+    'autophagy-fasting-cellular-cleanup-science': 'autophagy-fasting-cellular-cleanup-metabolism',
+    'probiotics-vs-prebiotics-gut-health-science': 'probiotics-prebiotics-microbiome-complete-guide',
+    'sleep-deprivation-hunger-hormones-weight-loss': 'sleep-and-nutrition',
+    'the-end-of-manual-logging': 'hidden-cost-manual-logging',
+    'science-of-hydration': 'hydration-metabolism-water-fat-loss',
+  }
+  assert.deepEqual(postRedirects, expected)
+  const html = retiredRedirectHtml('Kept Title', 'kept-slug')
+  const target = retiredRedirectUrl('kept-slug')
+  assert.equal(target, 'https://nutrilogix-ai.com/blog/kept-slug')
+  assert.match(html, /<meta http-equiv="refresh" content="0; url=https:\/\/nutrilogix-ai.com\/blog\/kept-slug">/)
+  assert.match(html, /<link rel="canonical" href="https:\/\/nutrilogix-ai.com\/blog\/kept-slug">/)
+  assert.match(html, /location\.replace\("https:\/\/nutrilogix-ai.com\/blog\/kept-slug" \+ location\.hash\)/)
+  assert.match(html, /<a href="https:\/\/nutrilogix-ai.com\/blog\/kept-slug">Kept Title<\/a>/)
+  assert.equal(/noindex/i.test(html), false)
+  assert.equal(html.includes('<div id="root">'), false)
 })
 
 test('canonical paths drop trailing slashes except the homepage', () => {
