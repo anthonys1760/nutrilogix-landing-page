@@ -5150,5 +5150,188 @@ export const generatedPosts = [
         "type": "cta"
       }
     ]
+  },
+  {
+    "slug": "grocery-list-from-meal-plan",
+    "title": "Grocery List From a Meal Plan: Use the Fridge First",
+    "excerpt": "Build a grocery list from a meal plan by scanning the fridge first, shopping only the gaps, grouping the list by category, and storing leftovers safely.",
+    "author": "Anthony Smith",
+    "authorInitial": "A",
+    "date": "Dec 17, 2026",
+    "dateISO": "2026-12-17",
+    "readTime": "8 min",
+    "category": "Meal Prep",
+    "keywords": "grocery list from meal plan, holiday grocery list, fridge scan recipes, smart shopping list, meal planning leftovers, food waste grocery shopping, leftover food safety",
+    "image": "/assets/images/holiday-grocery-paper-bags.jpg",
+    "imageAlt": "Paper grocery bags filled with produce, bread, and pantry staples on a wooden table. Photo via Unsplash, Unsplash License.",
+    "sources": [
+      "U.S. Environmental Protection Agency. Preventing Wasted Food at Home. https://www.epa.gov/recycle/preventing-wasted-food-home",
+      "U.S. Department of Agriculture. Food Waste FAQs. https://www.usda.gov/about-food/food-safety/food-loss-and-waste/food-waste-faqs (current official URL; usda.gov/foodwaste/faqs redirects here)",
+      "USDA Food Safety and Inspection Service. Leftovers and Food Safety. https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+      "FoodSafety.gov. Cold Food Storage Chart. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+      "Hero photograph via Unsplash (photo-1542838132-92c53300491e), Unsplash License. https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Holiday week is when the cart gets heavy and the fridge gets ignored. You already bought cranberries, broth, and a second bag of onions “just in case,” then you buy them again because the store run happens before anyone opens the door. A grocery list from a meal plan is supposed to prevent that. It only works if the plan starts with food you already have — not with a blank notepad and a seasonal display."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is not the leftover-cooking post. <a href=\"/blog/thanksgiving-leftovers-logged\">Thanksgiving Leftovers, Logged</a> is about the week <em>after</em> the meal: storing turkey safely and turning it into lunches. This one is about the run <em>before</em> the table is set: take stock, plan meals around the fridge and pantry, then buy only the gaps. If a party is on the calendar too, <a href=\"/blog/holiday-party-logging\">logging the plate without hiding in a hallway</a> is a separate problem."
+      },
+      {
+        "type": "heading",
+        "text": "The short answer"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Open the fridge, freezer, and pantry first.</strong> The <a href=\"https://www.epa.gov/recycle/preventing-wasted-food-home\">EPA’s Preventing Wasted Food at Home</a> page says to look there before you shop so you do not buy food you already have, then make a list of what needs to be used up and plan upcoming meals around it.",
+          "<strong>Write the meal plan next, then the list.</strong> EPA: plan meals for the week before you go shopping and buy only what those meals need. Include quantities — for example, “salad greens — enough for two lunches” — so you do not overbuy.",
+          "<strong>Group the list by category</strong> so the store trip is one pass, not a zigzag. Nutrilogix’s Smart Shopping List (a premium feature) does that grouping in the app.",
+          "<strong>Plan storage while you still have counter space.</strong> USDA FSIS leftover rules and the FoodSafety.gov cold-storage chart are the clock, not a vibe. Shallow containers, 3 to 4 days in the fridge for cooked leftovers, freeze what you will not eat in that window."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why the fridge comes before the cart"
+      },
+      {
+        "type": "paragraph",
+        "text": "USDA’s <a href=\"https://www.usda.gov/about-food/food-safety/food-loss-and-waste/food-waste-faqs\">Food Waste FAQs</a> (the current official page; the older usda.gov/foodwaste/faqs URL now points here) estimate food waste at 30–40 percent of the U.S. food supply, based on Economic Research Service work putting retail-and-consumer food loss at 31 percent — about 133 billion pounds and $161 billion in 2010. Consumers add to that when they buy or cook more than they need and throw out the extras. The FAQ’s first prevention line: do not create the waste in the first place, including by improving shopping and cooking. The <a href=\"https://www.epa.gov/recycle/preventing-wasted-food-home\">EPA</a> adds that one-third of U.S. food goes uneaten, that the average family of four spends almost $3,000 a year on food that is not eaten, and that in 2019 about 96 percent of households’ wasted food went to landfills, combustion, or the sewer (the rest was composted)."
+      },
+      {
+        "type": "callout",
+        "text": "<strong>EPA’s shopping sequence is the whole method:</strong> look in the refrigerator, freezer, and pantry first; list what needs to be used; plan meals around that list; shop only for those meals; put quantities on the list; remember that bulk or “buy one, get one” deals save money only if you actually use the food before it spoils."
+      },
+      {
+        "type": "heading",
+        "text": "Take stock in 10 minutes"
+      },
+      {
+        "type": "paragraph",
+        "text": "You need a short inventory, not a spreadsheet: proteins, produce that will not last, opened dairy, leftover cooked food, pantry staples. EPA: refrigerators at 40°F or below; the door is the warmest spot (condiments are fine; EPA does not recommend milk or eggs there); meat, poultry, and fish on the lower, colder shelves. Freeze what will not be eaten in time and label contents and date."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you would rather photograph the shelves than write chips by hand, Nutrilogix Fridge Scan is the same inventory with a camera. I walked through the feature in <a href=\"/blog/scan-your-fridge-ai-recipes\">Scan Your Fridge, Get AI Recipes</a>. Holiday week does not change the loop: detect what is there, then cook from it before you add a cart."
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/fridge-scan.png",
+        "alt": "Nutrilogix Fridge Scan screen with detected ingredients — watermelon, carrots, tomatoes, ham and deli meat, eggs, mayonnaise, tomato sauce, beer, water, and butter — plus recipe cards with calories, protein, carbs, fat, and Save and Log Meal buttons. This is a general fridge-scan example, not a holiday fridge."
+      },
+      {
+        "type": "paragraph",
+        "text": "The screenshot is a real Fridge Scan, not a December holiday fridge — watermelon, carrots, tomatoes, ham/deli meat, eggs, mayonnaise, tomato sauce, beer, water, and butter. Ingredients show as chips, then recipe cards with macros. In this example a veggie-packed egg scramble with tomatoes and ham is 280 calories, 22 grams of protein, 8 grams of carbs, and 18 grams of fat, tagged 15 minutes and easy, with <strong>Save</strong> and <strong>Log Meal</strong>. A second card, grilled watermelon and tomato salad with ham, is 220 calories, 14 grams of protein, 18 grams of carbs, and 10 grams of fat. Those numbers are the kind of breakdown you want before you cook, not a roast-and-sides menu."
+      },
+      {
+        "type": "heading",
+        "text": "Plan meals around what you already have"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once the inventory exists, the meal plan is a matching exercise. Assign the most perishable items first (leafy greens, cooked leftovers, fresh poultry). Fill the rest with pantry and freezer food. Only then write the gaps: the one fresh herb, the extra pounds of potatoes, the cream you actually need for two recipes. That is how you get a grocery list from a meal plan instead of a meal plan from a stuffed cart. The everyday version of this habit is in <a href=\"/blog/meal-planning\">5 Simple Steps to Effective Meal Planning</a>; holiday week just has a harder deadline. If you batch-cook on ordinary weeks, the short-session mindset in <a href=\"/blog/7-minute-meal-prep\">7-minute meal prep</a> still applies: you are finishing food you already own."
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Count meals you will actually eat at home.</strong> EPA: make the shopping list based on how many meals you will eat at home, including nights out, frozen precooked meals, and leftover nights. A four-night holiday plan is not seven breakfasts, lunches, and dinners if half the household is traveling.",
+          "<strong>Name the dishes, then the missing ingredients.</strong> “Ham, leftover roasted carrots, eggs” might already be a scramble. The list item is not “breakfast food.” It is “one onion” if that is the only gap.",
+          "<strong>Do not rebuild the store.</strong> If the recipe needs one item you do not have, add only that. A holiday week is a bad time to discover a 14-ingredient side that uses none of the produce already in the drawer.",
+          "<strong>Leave room for leftovers on purpose.</strong> If Thursday dinner will feed Friday lunch, do not also buy a separate Friday protein. That is the planning version of the leftover week, not the cooking version."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Build the grocery list from the gaps, grouped by category"
+      },
+      {
+        "type": "paragraph",
+        "text": "Write the list in the order you walk the store, or let the app group it. Either way, a category list is faster than a recipe-order list that sends you to produce, then dairy, then produce again. The Nutrilogix homepage describes Auto-Lists as building a grocery list from your meal plan and what is already in the fridge, with items sorted by category. The in-app screen below is the Smart Shopping List, labeled a <strong>premium feature</strong>."
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/nutrilogix-smart-shopping-list.webp",
+        "alt": "Nutrilogix Smart Shopping List on iPhone, marked Premium Feature: suggested meal plan cards for Grilled Chicken Salad and a lentil dish, then a checklist of 0 of 17 items grouped under Carbs (rolled oats 3 lbs, whole wheat tortillas 1 pack), Fat (avocado, almonds 1 bag, olive oil 1 bottle), and a Fruit section heading, with a Saved badge and Shopping tab selected."
+      },
+      {
+        "type": "paragraph",
+        "text": "What the screenshot actually shows: a Suggested Meal Plan with cards (Grilled Chicken Salad — grilled chicken breast with mixed greens and veggies — and a second card starting “Lentil…”). Progress reads <strong>0 of 17 items completed</strong>. The checklist is grouped by <strong>Carbs</strong>, <strong>Fat</strong>, and <strong>Fruit</strong> (Fruit rows sit below the fold), with quantities on the right: rolled oats 3 lbs, whole wheat tortillas 1 pack, almonds 1 bag, olive oil 1 bottle. Rows include short notes. The header says the AI analyzes eating habits and creates a plan; <strong>New Plan</strong> sits next to the cards; the list is marked Saved. Tabs: Home, Progress, Shopping (selected), Profile. This shot does not show fridge subtraction, Produce/Dairy aisle names, or a Health Score — I am not claiming those from the image."
+      },
+      {
+        "type": "callout",
+        "text": "Use the grouped checklist the way EPA uses quantities: buy the amount the plan needs. Three pounds of oats is a real quantity on this example list — it is not a holiday shopping target. Your gaps will be shorter if the fridge already has half the ingredients."
+      },
+      {
+        "type": "heading",
+        "text": "Shop once, then store like the clock is real"
+      },
+      {
+        "type": "paragraph",
+        "text": "The list gets you out of the store. Storage is what keeps the food from becoming the next USDA “buy more than you need” example. The <a href=\"https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety\">USDA Food Safety and Inspection Service leftover page</a> is the same guidance I used in the leftover-week post, applied here as a plan, not a recap of turkey hash."
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Danger zone:</strong> bacteria grow rapidly between 40°F and 140°F. After cooking, or after food comes off a warmer, refrigerate leftovers within <strong>2 hours</strong> — or within <strong>1 hour</strong> if the room is above 90°F. Throw away perishable food left out longer.",
+          "<strong>Cool fast:</strong> divide large dishes into shallow containers so they reach 40°F or below quickly. Cut a whole roast or turkey into smaller pieces before it goes in the fridge (slice breast meat; legs and wings can stay whole).",
+          "<strong>Wrap well:</strong> cover leftovers, use airtight packaging, refrigerate or freeze right away so they stay moist and do not pick up other odors.",
+          "<strong>Fridge vs freezer:</strong> FSIS says leftovers can stay in the refrigerator <strong>3 to 4 days</strong>, or in the freezer <strong>3 to 4 months</strong> for best quality (frozen leftovers kept at 0°F stay safe longer, but dry out and lose flavor).",
+          "<strong>Reheat to 165°F</strong> on a food thermometer. Bring sauces, soups, and gravies to a rolling boil. Cover food in the microwave, rotate it, and check more than one spot."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "<a href=\"https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts\">FoodSafety.gov’s cold storage chart</a> (last reviewed September 19, 2023) is the item-by-item version — the same page points to FoodKeeper for more than 650 foods. Freezer times there are about quality; food held continuously at 0°F or below can be kept indefinitely. Holiday-relevant rows: cooked meat or poultry leftovers, 3 to 4 days fridge and 2 to 6 months freezer; soups and stews with vegetables or meat, 3 to 4 days fridge and 2 to 3 months freezer; opened luncheon meat, 3 to 5 days fridge. If Friday lunch will not finish the roast, freeze a labeled portion the night you cook."
+      },
+      {
+        "type": "heading",
+        "text": "After you shop, log the meals you actually cook"
+      },
+      {
+        "type": "paragraph",
+        "text": "The list is not a nutrition log. When you cook from the plan, log the plate — Fridge Scan’s Log Meal button on a recipe card, or a photo of the serving. Nutrilogix Health Scores rate food quality from 0 to 100; they are not a grocery checklist. If you want the longer explanation of why a calorie total is not the whole story, see <a href=\"/blog/health-scores-beyond-calories\">Health Scores: Why Calories Alone Are Lying to You</a>. I will not invent gram counts for your ham, trays of roasted vegetables, or pie. Portions vary."
+      },
+      {
+        "type": "heading",
+        "text": "FAQ"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Do I need Nutrilogix to build a grocery list from a meal plan?</strong> No. EPA’s sequence — inventory, meals, list with quantities — works on paper. The app is a camera for the fridge and a grouped checklist for the gaps.",
+          "<strong>Does the Smart Shopping List screenshot prove it skipped what was in my fridge?</strong> No. That screen shows a suggested meal plan and a 17-item checklist grouped under Carbs, Fat, and Fruit. The marketing copy on the site talks about checking the fridge; this article does not treat the screenshot as that proof.",
+          "<strong>Is this the same as the leftover turkey post?</strong> No. That post is cook-from-leftovers after the meal. This one is shop-from-inventory before the meal. Link them in that order.",
+          "<strong>How long can cooked holiday food sit in the fridge?</strong> FSIS: 3 to 4 days for leftovers. FoodSafety.gov lists cooked meat or poultry leftovers the same way. Freeze earlier if you will not eat it in that window."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to actually do this week"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Open the fridge before you open a shopping app.</strong> Ten minutes of inventory beats an extra bag of produce you already own.",
+          "<strong>Write three to five meals around the perishable food,</strong> then list only the missing items, with quantities.",
+          "<strong>Group the list</strong> (Carbs / Fat / Fruit in the Smart Shopping List example, or produce / dairy / meat in the store) and walk the aisles once.",
+          "<strong>When you cook, cool in shallow containers within two hours</strong> and decide the same day what you will eat in 3 to 4 days versus freeze.",
+          "<strong>Log the plate you eat,</strong> not the receipt. The grocery list got you home. The log is the meal."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you remember one line: a grocery list from a meal plan is a gap list. The fridge is the first page of the plan, not a surprise you discover when you try to put the bags away."
+      },
+      {
+        "type": "paragraph",
+        "text": "This article is for general information only and is not medical advice."
+      },
+      {
+        "type": "cta"
+      }
+    ]
   }
 ]
