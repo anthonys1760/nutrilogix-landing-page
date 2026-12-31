@@ -16,6 +16,20 @@ test('unpublishedBlogLinkTargets ignores published slugs and pagination', () => 
   assert.deepEqual(unpublishedBlogLinkTargets(html, published), ['future-dated-post'])
 })
 
+
+test('why-people-quit-calorie-tracking is unpublished until Jan 7, 2027', () => {
+  const before = new Date('2027-01-06T18:00:00.000Z')
+  const onDay = new Date('2027-01-07T17:00:00.000Z')
+  const beforeSlugs = new Set(listPublishedPosts(before).map((post) => post.slug))
+  const onDaySlugs = new Set(listPublishedPosts(onDay).map((post) => post.slug))
+  const html = '<a href="/blog/why-people-quit-calorie-tracking">Why people quit calorie tracking</a>'
+
+  assert.deepEqual(unpublishedBlogLinkTargets(html, beforeSlugs), ['why-people-quit-calorie-tracking'])
+  assert.deepEqual(unpublishedBlogLinkTargets(html, onDaySlugs), [])
+  assert.equal(beforeSlugs.has('why-people-quit-calorie-tracking'), false)
+  assert.ok(onDaySlugs.has('why-people-quit-calorie-tracking'))
+})
+
 test('holiday-party-logging is allowed once its publish day arrives', () => {
   const before = new Date('2026-11-16T18:00:00.000Z')
   const onDay = new Date('2026-11-19T17:00:00.000Z')

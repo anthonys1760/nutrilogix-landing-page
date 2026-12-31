@@ -18,10 +18,24 @@ const future = new Date('2026-01-01T18:00:00.000Z')
 test('listPublishedPosts excludes future-dated posts', () => {
   const published = listPublishedPosts(now)
   assert.equal(published.some((post) => post.slug === 'holiday-party-logging'), false)
+  assert.equal(published.some((post) => post.slug === 'why-people-quit-calorie-tracking'), false)
   assert.ok(published.length >= 60)
   const early = listPublishedPosts(future)
   assert.ok(early.length < published.length)
   assert.equal(early.every((post) => isPublished(post, future)), true)
+})
+
+
+test('why-people-quit-calorie-tracking publishes on its dateISO, not before', () => {
+  const before = new Date('2027-01-06T18:00:00.000Z')
+  const onDay = new Date('2027-01-07T17:00:00.000Z')
+  assert.equal(listPublishedPosts(before).some((post) => post.slug === 'why-people-quit-calorie-tracking'), false)
+  assert.equal(listPublishedPosts(onDay).some((post) => post.slug === 'why-people-quit-calorie-tracking'), true)
+  const post = generatedPosts.find((post) => post.slug === 'why-people-quit-calorie-tracking')
+  assert.ok(post)
+  assert.equal(post.dateISO, '2027-01-07')
+  assert.equal(isPublished(post, before), false)
+  assert.equal(isPublished(post, onDay), true)
 })
 
 test('related posts are published, 2–3 items, and skip the current slug', () => {
